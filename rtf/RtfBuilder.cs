@@ -246,7 +246,8 @@ namespace Chizl.Rtf
                 {
                     _lastFontSize = getRtfSize;
                     if (append)
-                        _contentTextAscii.Append($"\\fs{_lastFontSize} {Environment.NewLine}");
+                        _contentTextRtf.Append($"\\fs{_lastFontSize} {Environment.NewLine}");
+                    //_contentTextAscii.Append($"\\fs{_lastFontSize}{Environment.NewLine}"); // <-- Appends to Ascii instead of _contentTextRtf
                 }
             }
         }
